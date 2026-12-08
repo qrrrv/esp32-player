@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 260" width="1160" height="260" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EF4444"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="260" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="24" y="30" font-size="15" font-weight="bold" fill="#0F172A">АРХИТЕКТУРА СИСТЕМЫ И КАСКАД ПИТАНИЯ</text>
+
+  <!-- Box 1: Battery (x=24..164) -->
+  <g transform="translate(24, 52)">
+    <rect width="140" height="68" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+    <rect x="0" y="0" width="140" height="6" rx="3" fill="#F59E0B"/>
+    <text x="70" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F172A">Аккумулятор</text>
+    <text x="70" y="47" text-anchor="middle" font-size="11.5" fill="#475569">Li-ion 3.7 В</text>
+    <text x="70" y="61" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#D97706">1800 мА·ч</text>
+  </g>
+
+  <line x1="164" y1="86" x2="202" y2="86" stroke="#EF4444" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+
+  <!-- Box 2: TP4056 (x=206..350) -->
+  <g transform="translate(206, 52)">
+    <rect width="144" height="68" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+    <rect x="0" y="0" width="144" height="6" rx="3" fill="#0284C7"/>
+    <text x="72" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F172A">Плата TP4056</text>
+    <text x="72" y="47" text-anchor="middle" font-size="11.5" fill="#475569">Зарядка Type-C</text>
+    <text x="72" y="61" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0284C7">+ защита АКБ</text>
+  </g>
+
+  <!-- Gap x=350..420 (70px wide for "Тумблер") -->
+  <line x1="350" y1="86" x2="416" y2="86" stroke="#EF4444" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <text x="385" y="76" text-anchor="middle" font-size="10" font-weight="bold" fill="#DC2626">Тумблер</text>
+
+  <!-- Box 3: MT3608 (x=420..574) -->
+  <g transform="translate(420, 52)">
+    <rect width="154" height="68" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+    <rect x="0" y="0" width="154" height="6" rx="3" fill="#EF4444"/>
+    <text x="77" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F172A">DC-DC MT3608</text>
+    <text x="77" y="47" text-anchor="middle" font-size="11.5" fill="#475569">Повышающий</text>
+    <text x="77" y="61" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#DC2626">3.7 В → 5.00 В</text>
+  </g>
+
+  <!-- Gap x=574..634 (60px wide for "5.0 В") -->
+  <line x1="574" y1="86" x2="630" y2="86" stroke="#EF4444" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <text x="604" y="76" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#DC2626">5.0 В</text>
+
+  <!-- Box 4: ESP32 Core (x=634..864) -->
+  <g transform="translate(634, 44)">
+    <rect width="230" height="84" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+    <text x="115" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">ESP32 DevKit V1</text>
+    <text x="115" y="50" text-anchor="middle" font-size="11.5" fill="#38BDF8">ESP-WROOM-32 • 160 МГц</text>
+    <text x="115" y="69" text-anchor="middle" font-size="10.5" fill="#94A3B8">Чтение WAV + UI + BT A2DP</text>
+  </g>
+
+  <!-- Gap x=864..936 (72px wide for "Bluetooth") -->
+  <line x1="864" y1="86" x2="932" y2="86" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="5 3" marker-end="url(#arrowBlue)"/>
+  <text x="900" y="76" text-anchor="middle" font-size="10" font-weight="bold" fill="#0284C7">Bluetooth</text>
+
+  <!-- Box 5: Headphones (x=936..1136) -->
+  <g transform="translate(936, 52)">
+    <rect width="200" height="68" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+    <text x="100" y="28" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F172A">Наушники (A2DP)</text>
+    <text x="100" y="47" text-anchor="middle" font-size="11.5" fill="#475569">Потоковый стереозвук</text>
+    <text x="100" y="61" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0284C7">44.1 кГц • 16 бит</text>
+  </g>
+
+  <!-- Row 2: Peripherals under ESP32 -->
+  <g transform="translate(420, 166)">
+    <rect width="275" height="72" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6"/>
+    <text x="137" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F172A">Модуль MicroSD (SPI)</text>
+    <text x="137" y="45" text-anchor="middle" font-size="11" fill="#475569">Питание: 5 В (VIN) • FAT32</text>
+    <text x="137" y="62" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#7C3AED">CS → TX2 (17) | SCK 18 | MISO 19 | MOSI 23</text>
+  </g>
+  <line x1="668" y1="128" x2="668" y2="162" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <text x="656" y="149" text-anchor="end" font-size="10" font-weight="bold" fill="#7C3AED">SPI</text>
+
+  <g transform="translate(725, 166)">
+    <rect width="411" height="72" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6"/>
+    <text x="205" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#0F172A">Комбинированный модуль OLED 0.96&quot; + 4 кнопки</text>
+    <text x="205" y="45" text-anchor="middle" font-size="11" fill="#475569">Экран I2C (3.3 В): SCL → D22, SDA → D21</text>
+    <text x="205" y="62" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0284C7">Кнопки K1–K4 → D32, D33, D25, D26 (общий GND)</text>
+  </g>
+  <line x1="818" y1="128" x2="818" y2="162" stroke="#0284C7" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="830" y="149" text-anchor="start" font-size="10" font-weight="bold" fill="#0284C7">I2C + GPIO</text>
+</svg>

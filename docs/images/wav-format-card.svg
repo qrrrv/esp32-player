@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 155" width="1160" height="155" font-family="DejaVu Sans, sans-serif">
+  <rect width="1160" height="155" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="24" y="29" font-size="14.5" font-weight="bold" fill="#0F172A">ТРЕБОВАНИЯ К КАРТЕ ПАМЯТИ И АУДИОФАЙЛАМ (БЕЗ СЖАТИЯ)</text>
+
+  <g transform="translate(24, 44)">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="212" height="90" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="106" y="26" text-anchor="middle" font-size="11" font-weight="bold" fill="#64748B">ФАЙЛОВАЯ СИСТЕМА</text>
+    <text x="106" y="54" text-anchor="middle" font-size="20" font-weight="bold" fill="#0284C7">FAT32</text>
+    <text x="106" y="76" text-anchor="middle" font-size="11" fill="#475569">До 32 ГБ • Корень /</text>
+
+    <!-- Card 2 -->
+    <rect x="225" y="0" width="212" height="90" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="331" y="26" text-anchor="middle" font-size="11" font-weight="bold" fill="#64748B">КОНТЕЙНЕР / КОДЕК</text>
+    <text x="331" y="54" text-anchor="middle" font-size="20" font-weight="bold" fill="#7C3AED">.WAV (PCM)</text>
+    <text x="331" y="76" text-anchor="middle" font-size="11" fill="#475569">До 100 треков в списке</text>
+
+    <!-- Card 3 -->
+    <rect x="450" y="0" width="212" height="90" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="556" y="26" text-anchor="middle" font-size="11" font-weight="bold" fill="#64748B">ЧАСТОТА ДИСКРЕТИЗАЦИИ</text>
+    <text x="556" y="54" text-anchor="middle" font-size="20" font-weight="bold" fill="#16A34A">44 100 Гц</text>
+    <text x="556" y="76" text-anchor="middle" font-size="11" fill="#475569">Стандарт 44.1 кГц</text>
+
+    <!-- Card 4 -->
+    <rect x="675" y="0" width="212" height="90" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="781" y="26" text-anchor="middle" font-size="11" font-weight="bold" fill="#64748B">РАЗРЯДНОСТЬ</text>
+    <text x="781" y="54" text-anchor="middle" font-size="20" font-weight="bold" fill="#D97706">16 бит</text>
+    <text x="781" y="76" text-anchor="middle" font-size="11" fill="#475569">Signed 16-bit LE</text>
+
+    <!-- Card 5 -->
+    <rect x="900" y="0" width="212" height="90" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="1006" y="26" text-anchor="middle" font-size="11" font-weight="bold" fill="#64748B">КАНАЛЫ И ПОТОК</text>
+    <text x="1006" y="54" text-anchor="middle" font-size="20" font-weight="bold" fill="#DB2777">2.0 Stereo</text>
+    <text x="1006" y="76" text-anchor="middle" font-size="11" fill="#475569">Поток 176.4 КБ/с</text>
+  </g>
+</svg>
