@@ -43,7 +43,7 @@
     <text x="216" y="39" text-anchor="end" font-size="10" font-weight="bold" fill="#38BDF8">80%</text>
     <line x1="34" y1="45" x2="226" y2="45" stroke="#1E293B" stroke-width="1.2"/>
 
-    <text x="130" y="66" text-anchor="middle" font-size="13" font-weight="bold" fill="#F8FAFC">BT PLAYER • A2DP</text>
+    <text x="130" y="66" text-anchor="middle" font-size="13" font-weight="bold" fill="#F8FAFC">ESP32 PLAYER</text>
 
     <g transform="translate(38, 76)">
       <rect x="0"   y="26" width="8" height="22" rx="1.5" fill="url(#barGrad)"/>
@@ -85,12 +85,12 @@
   <g transform="translate(360, 62)">
     <rect x="0" y="0" width="235" height="28" rx="14" fill="#0EA5E9" opacity="0.22"/>
     <rect x="0" y="0" width="235" height="28" rx="14" fill="none" stroke="#38BDF8" stroke-width="1.2"/>
-    <text x="117" y="18.5" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#7DD3FC">DIY HARDWARE • ESP32-A2DP</text>
+    <text x="117" y="18.5" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#7DD3FC">DIY AUDIO PLAYER • ESP32</text>
 
-    <text x="0" y="74" font-size="37" font-weight="bold" fill="#FFFFFF">ESP32 Bluetooth</text>
-    <text x="0" y="116" font-size="37" font-weight="bold" fill="url(#accentCyan)">Аудиоплеер (WAV → BT)</text>
+    <text x="0" y="74" font-size="37" font-weight="bold" fill="#FFFFFF">Плеер на ESP32</text>
+    <text x="0" y="116" font-size="37" font-weight="bold" fill="url(#accentCyan)">WAV → наушники</text>
 
-    <text x="0" y="152" font-size="15" fill="#CBD5E1">Автономный плеер несжатых треков с microSD на беспроводные наушники</text>
+    <text x="0" y="152" font-size="15" fill="#CBD5E1">Автономное воспроизведение WAV с карты microSD</text>
 
     <g transform="translate(0, 178)">
       <rect x="0" y="0" width="174" height="32" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>

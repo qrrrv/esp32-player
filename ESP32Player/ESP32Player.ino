@@ -224,7 +224,7 @@ int centerX(const char* text) {          // для кириллицы (UTF-8)
 // ================== ЭКРАНЫ ==================
 // Заставка при включении: расходящиеся волны + печатающееся название
 void splash() {
-  const char* title = "BT PLAYER";
+  const char* title = "ESP32 PLAYER";
   int len = strlen(title);
   for (int f = 0; f < 44; f++) {
     u8g2.clearBuffer();

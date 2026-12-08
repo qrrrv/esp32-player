@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="docs/images/banner.svg" alt="ESP32 Bluetooth Аудиоплеер" width="100%" />
+<img src="docs/images/banner.svg" alt="Плеер на ESP32 — WAV-аудио" width="100%" />
+
+<h1>Плеер на ESP32</h1>
 
 <p>
   <a href="#схема-подключения-и-распиновка"><img src="https://img.shields.io/badge/Платформа-ESP32_DevKit_V1-0F172A?style=for-the-badge&logo=espressif&logoColor=38BDF8" alt="ESP32"></a>
@@ -176,7 +178,7 @@
 2. Установите две библиотеки через *Менеджер библиотек* (или ZIP-архивами):
    - **`ESP32-A2DP`** (*Phil Schatzmann*)
    - **`U8g2`** (*oliver*)
-3. Откройте скетч `ESP32_BT_Player/ESP32_BT_Player.ino` и впишите в строке `19` точное имя ваших наушников:
+3. Откройте скетч `ESP32Player/ESP32Player.ino` и впишите в строке `19` точное имя ваших наушников:
    ```cpp
    const char* HEADPHONES_NAME = "QCY-T13";
    ```
